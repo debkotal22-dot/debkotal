@@ -1,0 +1,70 @@
+<!Doctype html>
+<html lang="en">
+<head>
+    <title>(DK)Rock Paper Scissors-2</title>
+    <link rel="stylesheet" href="rps.css">
+</head>
+
+<body>
+    
+    <h1>Rock Paper Scissors</h1>
+    
+    <button class="rps-button rock-button"><img class="rps-image" src="Rock-emoji.png" alt="Rock"></button>
+    <button class="rps-button paper-button"><img class="rps-image" src="Paper-emoji.png" alt="Paper"></button>
+    <button class="rps-button scissor-button"><img class="rps-image" src="Scissor-emoji.png" alt="Scissors"></button>
+
+    <p class="result-display"></p>
+
+    <p class="moves-display"></p>
+
+    <div class="score-counter">
+        <p>Wins: <span class="wins">0</span></p>
+        <p>Losses: <span class="losses">0</span></p>
+        <p>Draws: <span class="draws">0</span></p>
+    </div>
+
+    <button class="reset-button">Reset Score</button>
+    <button class="autoplay-button">Auto play</button>
+
+    <!-- js code -->
+    <script src="rps2.js">
+
+    //     function autoPlay() {setInterval( function() {
+    //         const compMove1 = compMovePick();
+    //         const compMove2 = compMovePick();
+
+    //         let result = '';
+
+    //         if (compMove1 === compMove2) {
+    //             result = 'Tie';
+    //             scoreCounter.Tie++;
+    //         }
+    //         else if(compMove1 === 'Rock' && compMove2 === 'Scissor' ||
+    //                 compMove1 === 'Paper' && compMove2 === 'Rock'||
+    //                 compMove1 === 'Scissor' && compMove2 === 'Paper' )
+    //                 {
+    //             result = 'You Won';
+    //             scoreCounter.win++;
+    //         }
+    //         else{
+    //             result = 'You lost';
+    //             scoreCounter.lose++;
+    //         }
+
+    //         localStorage.setItem('scoreCounter', JSON.stringify(scoreCounter));
+            
+    //         document.querySelector('.result-display').innerText = result;
+
+    //         document.querySelector('.moves-display').innerHTML = 
+    //         `You: <img class="moves-img-display" src="${compMove1}-emoji.png">   
+    //         <img class="moves-img-display" src="${compMove2}-emoji.png">: comp`;
+
+    //         // Update the UI with the new scores
+    //         document.querySelector('.wins').innerText = scoreCounter.win;
+    //         document.querySelector('.losses').innerText = scoreCounter.lose;
+    //         document.querySelector('.draws').innerText = scoreCounter.Tie;
+    //     },2000);
+    // }
+    </script>
+</body>
+</html>
