@@ -1,0 +1,176 @@
+body {
+    margin: 0px;   
+}
+
+.header-section {
+    background-color: rgb(19, 25, 33);
+    color: white;
+    padding-left: 15px;
+    padding-right: 15px;
+
+    position: fixed;
+    
+    top: 0;            /* bilkul upar chipka dega */
+    left: 0;
+    right: 0;
+    height: 60px;
+    z-index: 9999;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    font-family: Roboto, Arial, Helvetica, sans-serif;
+}
+
+.amazon-logo{
+    width: 100px;
+    margin-top: 5px;
+}
+
+.amazon-mobile-logo{
+    display: none;
+}
+
+.amazon-header-left-section{
+    width: 180px;
+}
+
+@media (max-width: 800px) {
+  .amazon-header-left-section {
+    width: unset;
+  }
+}
+
+.header-link{
+    padding: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    border: 1px solid rgba(0, 0, 0, 0);
+    border-radius: 2px;
+}
+
+.search-container{
+    display: flex;
+    flex: 1;
+    max-width: 850px;
+    margin-left: 10px;
+    margin-right: 10px;
+    height: 40px;
+}
+
+.search-bar{
+    flex: 1;
+    border-radius: 5px;
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+    border: none;
+    padding-left: 15px;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-text:active,
+.search-text:focus{
+    border: 2px solid orange;
+}
+
+.search-icon-button{
+    width: 45px;
+    height: 40px;
+    background-color: rgb(254, 189, 105);
+    border: none;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    flex-shrink: 0;
+}
+
+.search-container img{
+    width: 24px;
+    margin-left: 2px;
+    margin-top: 3px;
+}
+
+.combine-container{
+    display: flex;
+    width: 180px;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: end;
+}
+
+.return-order{
+    display: flex;
+    flex-direction: column;
+    color: white;
+    text-decoration: none;
+    padding: 6px;
+}
+
+.return{
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.order{
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.cart-link-container{
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding: 6px;
+    text-decoration: none;
+}
+
+.cart-icon{
+    width: 50px;
+    height: 35px;
+    /* by default width and height was same only */
+}
+
+.cart-quantity{
+    color: rgb(240, 136, 4);
+    font-size: 16px;
+    font-weight: 700;
+
+    position: absolute;
+    top : 4px;
+    left: 26px;
+
+    width: 26px;
+    align-items: center;
+}
+
+.cart-text{
+    font-size: 15px;
+    font-weight: bold;
+    color: white;
+    margin-top: 10px;
+}
+
+/* when active,hover and focus */
+
+.amazon-logo:hover,
+.amazon-logo:active,
+.amazon-logo:focus
+{
+    border: 1px solid white;
+    border-radius: 2px;
+    padding: 10px;
+}
+
+.return-order:hover,
+.return-order:active,
+.return-order:focus,
+.cart-link-container:hover,
+.cart-link-container:active,
+.cart-link-container:focus
+{
+    border: 1px solid white;
+    border-radius: 2px;
+    /* padding: 10px; */
+}
